@@ -6,7 +6,7 @@ ruby file: ".ruby-version"
 
 # HTTP: interface Rack e servidor de aplicação.
 gem "puma", "~> 8.1.2"
-gem "rack", "~> 3.2.8"
+gem "rack", "~> 3.2.9"
 
 # Persistência: driver PostgreSQL e pool de conexões.
 gem "connection_pool", "~> 3.0.2"
